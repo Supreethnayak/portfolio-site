@@ -12,7 +12,7 @@ export default function Profile() {
           <div class="flex flex-wrap">
             <div class="w-full md:w-1/2 p-4">
               <img
-                src="assets\images\profile.png"
+                src="assets\images\sup.png"
                 alt="Profile Image"
                 class="w-[400px] h-auto hover:drop-shadow-lg transition-all rounded-md"
               />
@@ -22,9 +22,13 @@ export default function Profile() {
                 SUPREETH NAYAK
               </h3>
               <p>
-                2+ years of professional experience as a Frontend developer.
+                3+ YOE as a MERN Fullstack Developer
+                <br />
+                <span class="font-semibold">
+                  React.js | Node.js | Express.js | MongoDB | AWS
+                </span>
               </p>
-              <a
+              {/* <a
                 class="flex justify-center gap-2 w-1/2 p-3 mt-3 text-white text-center bg-blue-500 rounded-md hover:bg-blue-600 focus:outline-none cursor-pointer hover:drop-shadow-lg transition-all"
                 href="myResume.pdf"
                 target={`_blank`}
@@ -36,7 +40,7 @@ export default function Profile() {
                   alt="download icon"
                   class="w-5 h-5"
                 />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
