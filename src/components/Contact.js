@@ -75,7 +75,7 @@ export default function Contact() {
                 class="w-10 drop-shadow-lg"
               />
               <span class="pl-2 font-bold">Address:</span>
-              <span class="pl-3">{envVariable.VITE_ADDRESS}</span>
+              <span class="pl-3">Bengaluru, Karnataka, India</span>
             </div>
           </div>
         </div>
