@@ -12,52 +12,55 @@ export default function Experience() {
           </h2>
         </div>
 
-        <div class="w-full md:w-1/2 p-4 flex flex-col justify-center">
-          <span class="text-3xl font-bold mb-4">
-            Software Developer @Updapt CSR.
-          </span>
-          <span class="text-1xl font-bold">April 2022 - Present</span>
-          <p class="w-[90%]">
-            <span class="font-semibold flex justify-center">
-              What I’ve Worked On
-            </span>{" "}
-            <br />
-            🔹 Role-Based Access Control – Implemented secure authentication,
-            JWT-based authorization, and role-specific permissions for user
-            management. <br />
-            🔹 Real-Time Communication – Integrated Socket.io to enable instant
-            updates, live notifications, and seamless user interactions. <br />
-            🔹 API Optimization & Rate Limiting – Utilized Redis caching and
-            request throttling to enhance system performance and prevent abuse.{" "}
-            <br />
-            🔹 Automated Email Reminders & Task Scheduling – Implemented AWS
-            Lambda & SES to send scheduled email reminders, ensuring timely
-            notifications and task automation. <br />
-            🔹Data Visualization – Built interactive dashboards and trend
-            analysis charts using Chart.js for better decision-making. <br />
-            🔹 User Engagement & UI/UX Enhancements – Developed session-based
-            notifications, announcement pop-ups, and persistent preferences to
-            enhance user interaction. <br />
-            🔹 UI Development & Component Libraries – Worked with Tailwind CSS,
-            Material-UI, Bootstrap, Ant Design (AntD), daisyUI, and Chart.js to
-            build responsive, visually appealing, and accessible user interfaces
-            with reusable components. <br />
-            🔹 Secure Payment & Transactions – Integrated Braintree for seamless
-            checkout experiences, ensuring encrypted transactions and PCI
-            compliance. <br />
-            🔹 Scalable Web Architecture – Designed modular, reusable components
-            and optimized database queries to improve performance and
-            scalability.
-            {/* • Developed a Giphy clone using React, creating dynamic and
-            responsive UI components.
-            <br />
-            • Integrated Giphy API to fetch trending GIFs and search for
-            specific and related GIFs.
-            <br />
-            • Implemented features such as category-wise GIFs and sharing
-            option.
-            <br />• Technologies : React, Tailwind CSS, React icons package. */}
-          </p>
+        <div class="w-full md:w-2/3 p-4 flex flex-col gap-10">
+          <div>
+            <span class="text-3xl font-bold mb-2 block">Software Engineer I @Diligent</span>
+            <span class="text-lg font-bold block">June 2025 – Present</span>
+            <span class="block mb-4">Bengaluru, Karnataka, India</span>
+            <p class="w-[90%]">
+              <span class="font-semibold flex justify-center mb-2">What I’ve Worked On</span>
+              🔹 Contributing to the full stack development of scalable, secure, and maintainable enterprise applications.
+              <br />
+              🔹 Developing reusable UI components and shared packages for integration across multiple applications.
+              <br />
+              🔹 Designing and developing backend APIs, database models, and business logic.
+              <br />
+              🔹 Implementing authentication, authorization, and secure application workflows.
+              <br />
+              🔹 Collaborating with cross-functional teams to deliver end-to-end features and improve application quality.
+              <br />
+              🔹 Conducting code reviews and following engineering best practices.
+              <br /><br />
+              <span class="font-semibold">Technologies:</span>{" "}
+              React.js, TypeScript, Node.js, PostgreSQL, Prisma, REST APIs, Git, GitHub Packages.
+            </p>
+          </div>
+          <div>
+            <span class="text-3xl font-bold mb-2 block">Full Stack Developer @Updapt</span>
+            <span class="text-lg font-bold block">April 2022 – June 2025</span>
+            <span class="block mb-4">Mangaluru, Karnataka, India</span>
+            <p class="w-[90%]">
+              <span class="font-semibold flex justify-center mb-2">What I’ve Worked On</span>
+              🔹 Developed scalable and responsive full stack web applications using the MERN stack.
+              <br />
+              🔹 Designed and optimized MongoDB data models for efficient data processing.
+              <br />
+              🔹 Developed secure and maintainable REST APIs.
+              <br />
+              🔹 Implemented automated email notifications and backend workflows using AWS services.
+              <br />
+              🔹 Developed Excel-based reporting and bulk data import functionality.
+              <br />
+              🔹 Implemented role-based access control and JWT authentication.
+              <br />
+              🔹 Improved application performance using Redis caching and API rate limiting.
+              <br />
+              🔹 Developed reusable UI components and interactive dashboards.
+              <br /><br />
+              <span class="font-semibold">Technologies:</span>{" "}
+              React.js, JavaScript, TypeScript, Node.js, Express.js, MongoDB, Redis, REST APIs, JWT, AWS (S3, SES, Lambda).
+            </p>
+          </div>
         </div>
       </div>
     </>

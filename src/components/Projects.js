@@ -38,11 +38,11 @@ export default function Projects() {
                 🔹 Created a platform for developers to connect based on similar
                 interests and skills, with a chat feature.
                 <br />
-                🔹 Used Socket.io to build a real-time chat feature, allowing
-                developers to message each other instantly.
+                🔹 Built a real-time chat feature, allowing developers to
+                message each other instantly.
                 <br />
-                🔹 Utilized JWT stored in cookies to authenticate API requests,
-                optimizing security and performance by 40%.
+                🔹 Utilized JWT stored in cookies to authenticate API requests
+                securely.
                 <br />🔹 Built a responsive UI using React, Tailwind CSS, and
                 daisyUI for a modern and user-friendly experience.
               </p>

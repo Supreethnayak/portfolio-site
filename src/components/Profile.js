@@ -22,10 +22,10 @@ export default function Profile() {
                 SUPREETH NAYAK
               </h3>
               <p>
-                3+ YOE as a MERN Fullstack Developer
+                Software Engineer at Diligent | 4+ Years of Experience
                 <br />
                 <span class="font-semibold">
-                  React.js | Node.js | Express.js | MongoDB | AWS
+                  Full Stack Developer | MERN | AWS
                 </span>
               </p>
               {/* <a
